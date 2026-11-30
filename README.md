@@ -6,7 +6,7 @@
 
 No registry badge: `ichava/icon-sets-octicons` is not on Packagist, and installs come from the GitHub tags.
 
-> Octicons for the Ichava Laravel icon ecosystem: 716 SVGs across `16px` (372) and `24px` (344), vendored from `@primer/octicons`.
+> Octicons for the Ichava Laravel icon ecosystem: 759 SVGs across `16px` (399) and `24px` (360), vendored from `@primer/octicons`.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 

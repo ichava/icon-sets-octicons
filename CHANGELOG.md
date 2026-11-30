@@ -6,6 +6,7 @@ All notable changes to `ichava/icon-sets-octicons` follow [Keep a Changelog](htt
 
 ### Changed
 
+- Synced to @primer/octicons 19.43.0: 2 icons added, 759 in all (399 at 16px, 360 at 24px). The README, the composer description, the docs the stray-text file floor and the per-variant floor in `IconCountTest` (set at 19.33.0) say so; they still said 716 (372 and 344), older than the last sync.
 - The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-octicons`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
 
 ## [0.1.0] - 2026-11-13

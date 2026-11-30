@@ -4,7 +4,7 @@
 
 ## What it ships
 
-716 SVGs, addressed by variants -- see [Variants](variants.md). Counted from
+759 SVGs, addressed by variants -- see [Variants](variants.md). Counted from
 the tracked files rather than quoted from prose:
 
 ```bash
@@ -46,7 +46,7 @@ recipe reports whether a newer release exists.
 
 ## Why two size directories
 
-Upstream ships one flat directory, `<name>-16.svg` beside `<name>-24.svg`. They are two drawings, not one drawing scaled: each is redrawn for its grid. The pack files them as `16px/<name>` and `24px/<name>`, so the size is the variant and the name is the same in both. Not every icon exists at both sizes: 372 at 16px against 344 at 24px.
+Upstream ships one flat directory, `<name>-16.svg` beside `<name>-24.svg`. They are two drawings, not one drawing scaled: each is redrawn for its grid. The pack files them as `16px/<name>` and `24px/<name>`, so the size is the variant and the name is the same in both. Not every icon exists at both sizes: 399 at 16px against 360 at 24px.
 
 ## See also
 
