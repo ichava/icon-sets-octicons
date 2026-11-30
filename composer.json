@@ -1,6 +1,6 @@
 {
     "name": "ichava/icon-sets-octicons",
-    "description": "716 Octicons SVG icons (372 16px, 344 24px) from primer/octicons, GitHub marks excluded, for Laravel 13 on the Ichava icon ecosystem.",
+    "description": "759 Octicons SVG icons (399 16px, 360 24px) from primer/octicons, GitHub marks excluded, for Laravel 13 on the Ichava icon ecosystem.",
     "type": "ichava-icon-set",
     "keywords": [
         "laravel",

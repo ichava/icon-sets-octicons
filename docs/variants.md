@@ -2,7 +2,7 @@
 
 *Reference.*
 
-`ichava/icon-sets-octicons` ships **716 icons across two variants**:
+`ichava/icon-sets-octicons` ships **759 icons across two variants**:
 
 - **16px** — drawn on a 16×16 grid (`viewBox="0 0 16 16"`), filled with `currentColor`
 - **24px** — drawn on a 24×24 grid (`viewBox="0 0 24 24"`), filled with `currentColor`
@@ -12,8 +12,8 @@ The Ichava integration treats each variant as a separate icon "category" under t
 
 | Variant | Path prefix | Icons | Style |
 |---|---|---|---|
-| `16px` | `16px/<name>` | 372 | drawn on a 16×16 grid (`viewBox="0 0 16 16"`), filled with `currentColor` |
-| `24px` | `24px/<name>` | 344 | drawn on a 24×24 grid (`viewBox="0 0 24 24"`), filled with `currentColor` |
+| `16px` | `16px/<name>` | 399 | drawn on a 16×16 grid (`viewBox="0 0 16 16"`), filled with `currentColor` |
+| `24px` | `24px/<name>` | 360 | drawn on a 24×24 grid (`viewBox="0 0 24 24"`), filled with `currentColor` |
 
 The default variant is `16px`. Always include the variant prefix in the icon path: `ichava/icon-sets-octicons::16px/home` for 16px, `ichava/icon-sets-octicons::24px/home` for 24px.
 

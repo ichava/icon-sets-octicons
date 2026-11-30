@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 /**
  * The vendored set is complete: every variant directory holds at least the
- * number of SVGs upstream @primer/octicons 19.33.0 ships for it, after the
+ * number of SVGs upstream @primer/octicons 19.43.0 ships for it, after the
  * exclusions ATTRIBUTION.md lists. A sync that silently drops icons fails here.
  */
 function octicons_files(): string
@@ -12,12 +12,12 @@ function octicons_files(): string
     return dirname(__DIR__, 2) . '/resources/assets/svg/files';
 }
 
-/** @return array<string, int> variant => SVG count at upstream 19.33.0 */
+/** @return array<string, int> variant => SVG count at upstream 19.43.0 */
 function octicons_count_floor(): array
 {
     return [
-        '16px' => 372,
-        '24px' => 344,
+        '16px' => 399,
+        '24px' => 360,
     ];
 }
 

@@ -5,7 +5,7 @@
 [![Static analysis](https://github.com/ichava/icon-sets-octicons/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-octicons/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> Octicons for the Ichava Laravel icon ecosystem: 716 SVGs across `16px` (372) and `24px` (344), vendored from `@primer/octicons`.
+> Octicons for the Ichava Laravel icon ecosystem: 759 SVGs across `16px` (399) and `24px` (360), vendored from `@primer/octicons`.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 
