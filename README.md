@@ -1,9 +1,10 @@
 # ichava/icon-sets-octicons
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-octicons)](https://packagist.org/packages/ichava/icon-sets-octicons)
 [![Tests](https://github.com/ichava/icon-sets-octicons/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-octicons/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-octicons/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-octicons/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-octicons` is not on Packagist, and installs come from the GitHub tags.
 
 > Octicons for the Ichava Laravel icon ecosystem: 759 SVGs across `16px` (399) and `24px` (360), vendored from `@primer/octicons`.
 
